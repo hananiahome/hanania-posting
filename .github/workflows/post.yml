@@ -1,0 +1,22 @@
+name: Posting Hanania
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: posting
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 post.py
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+      - name: Simpan status antrean
+        run: |
+          git config user.name "hanania-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add queue.json
+          git diff --cached --quiet || (git commit -m "Update status antrean" && git push)
