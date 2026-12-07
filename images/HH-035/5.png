@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AuthorizationQueryParametersError</Code><Message>Invalid credential date "20261206". This date is not the same as X-Amz-Date: "20261207".</Message><RequestId>K2X6ETGWY153TYAV</RequestId><HostId>giVBtQvpDahw7Hfux2XWQSCvRpxcD5f7EhEVcjZ/vd03MCBydUEUtSDwvoLDyxoq+VS6dvuAd2TBgvcs5FAIYtxA6jZPSiWY</HostId></Error>
