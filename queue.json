@@ -137,7 +137,9 @@
     ],
     "ig": true,
     "fb": true,
-    "status": {}
+    "status": {
+      "fb": "scheduled:101500769166769_1163335759781228"
+    }
   },
   {
     "code": "HH-035",
