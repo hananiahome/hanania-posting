@@ -353,7 +353,10 @@
       "https://raw.githubusercontent.com/hananiahome/hanania-posting/main/images/HH-046/5.png"
     ],
     "ig": true,
-    "fb": true
+    "fb": true,
+    "status": {
+      "fb": "scheduled:101500769166769_1177953034986167"
+    }
   },
   {
     "code": "HH-047",
@@ -367,7 +370,10 @@
       "https://raw.githubusercontent.com/hananiahome/hanania-posting/main/images/HH-047/5.png"
     ],
     "ig": true,
-    "fb": true
+    "fb": true,
+    "status": {
+      "fb": "scheduled:101500769166769_1177953411652796"
+    }
   },
   {
     "code": "HH-048",
@@ -381,7 +387,8 @@
       "https://raw.githubusercontent.com/hananiahome/hanania-posting/main/images/HH-048/5.png"
     ],
     "ig": true,
-    "fb": true
+    "fb": true,
+    "status": {}
   },
   {
     "code": "HH-049",
@@ -395,7 +402,8 @@
       "https://raw.githubusercontent.com/hananiahome/hanania-posting/main/images/HH-049/5.png"
     ],
     "ig": true,
-    "fb": true
+    "fb": true,
+    "status": {}
   },
   {
     "code": "HH-050",
@@ -409,7 +417,8 @@
       "https://raw.githubusercontent.com/hananiahome/hanania-posting/main/images/HH-050/5.png"
     ],
     "ig": true,
-    "fb": true
+    "fb": true,
+    "status": {}
   },
   {
     "code": "HH-051",
@@ -423,7 +432,8 @@
       "https://raw.githubusercontent.com/hananiahome/hanania-posting/main/images/HH-051/5.png"
     ],
     "ig": true,
-    "fb": true
+    "fb": true,
+    "status": {}
   },
   {
     "code": "HH-052",
@@ -437,6 +447,7 @@
       "https://raw.githubusercontent.com/hananiahome/hanania-posting/main/images/HH-052/5.png"
     ],
     "ig": true,
-    "fb": true
+    "fb": true,
+    "status": {}
   }
 ]
